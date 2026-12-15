@@ -856,5 +856,9 @@
       ],
       "conclusion": "Cette évaluation complète de la Dermatology Active Cream EX d'INCELLDERM au Chili démontre sa viabilité en tant qu'alternative de premier plan au rétinol, portée par une forte demande de solutions anti-âge sans irritation. Avec un score moyen composite de 3.66 et un NPS de +11, le produit résonne bien avec les démographies aisées et professionnelles, en particulier celles ayant une peau sensible ou photo-vieillie. Cependant, des défis persistent dans l'optimisation de la texture pour le climat aride de Santiago et dans la surmonter des perceptions de puissance inférieure par rapport aux rétinoïdes traditionnels. Les interventions stratégiques axées sur l'éducation dirigée par des dermatologues, le partage transparent de données cliniques et des ajustements de formulation raffinés sont essentiels pour convertir les consommateurs neutres et élargir la part de marché. En abordant ces nuances régionales spécifiques, RIMAN peut se positionner efficacement comme un leader de confiance dans le secteur dermocosmétique latino-américain."
     }
+  },
+  "dois": {
+    "kaggle": "10.34740/kaggle/dsv/22383536",
+    "huggingface": "10.57967/hf/11688"
   }
 }
